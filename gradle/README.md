@@ -23,3 +23,5 @@ The second execution should then update:
  - `haveno/gradlew.bat`
 
 The four updated files are ready to be committed.
+
+<!-- Auto-update: 2025-10-10T19:34:49.786160 -->
